@@ -16,4 +16,4 @@ While it's acknowledged that some aspects may have been overlooked, the groundwo
 3. **Error Logging and Notifications**: Built-in mechanisms notify users of issues, ensuring transparency and quick resolution.  
 4. **Customizable Automation**: Ziggy’s workflows can be tailored to fit various use cases, from personal to professional applications.
 
-Ziggy’s architecture ensures reliability, scalability, and ease of use, making it ideal for both beginners and advanced users seeking a simplified yet powerful solution.
+Ziggy’s architecture ensures reliability, scalability, and ease of use, making it ideal for both beginners and advanced users seeking a simplified yet capable solution.
