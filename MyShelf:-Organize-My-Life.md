@@ -6,11 +6,11 @@ In short, think "Jarvis" ...but on a budget.
 
 ---
 
-# Ziggy: Data Automation System
+### Ziggy: Data Automation System
 
 Ziggy simplifies data management and automation using GitHub workflows. It handles tasks like syncing, archiving, and cleanup while maintaining flexibility for custom workflows. Powered by your Custom GPT setup, it ensures reliability without databases or middleware.
 
-## Features
+### Features
 
 - **Voice-Activated Interaction**: Engage with MyShelf using voice commands - courtesty of ChatGPT.
 - **Dynamic Categorization**: Manage various categories such as goals, inventory, and to-dos. Each category is stored in boxes, with the ability to nest boxes for detailed organization.
@@ -20,7 +20,7 @@ Ziggy simplifies data management and automation using GitHub workflows. It handl
 - **Workflows**: Automate tasks like syncing (`syncdata.yml`), archiving (`archivedata.yml`), and cleanup (`purgedata.yml`).
 - **Custom Automation**: Tailor workflows for personal or professional use.
 
-## How It Works
+### How It Works
 
 1. **Create and Label Boxes**: Start by creating boxes, which serve as categories or classifications for storing related items.
 2. **Nested Boxes**: Further organize by creating nested boxes within primary boxes.
@@ -28,11 +28,11 @@ Ziggy simplifies data management and automation using GitHub workflows. It handl
 4. **Set Reminders**: Use the reminders feature to set specific timelines for tasks or remember important dates.
 5. **Interact and Query**: At any point, interact with MyShelf to add, remove, or query items within the boxes.
 
-## Storage Solution
+### Storage Solution
 
 Improved long-term memory barrier by using GitHub repository, ensuring read/write access and data persistence.
 
-## Getting Started
+### Getting Started
 
 1. **Read the Docs**:
    - Read [Project_MyShelf.md](https://github.com/bsc7080gbc/genai_prompt_myshelf/blob/main/v4/Project_%20MyShelf.md)
@@ -47,7 +47,7 @@ Improved long-term memory barrier by using GitHub repository, ensuring read/writ
      ```
    - Add reminders, add new 'boxes' for organization. Experiment. 
 
-## Links
+### Links
 
 - [Repository](https://github.com/bsc7080gbc/genai_prompt_myshelf)
 - [Project Board](https://github.com/users/bsc7080gbc/projects/1)
@@ -55,7 +55,7 @@ Improved long-term memory barrier by using GitHub repository, ensuring read/writ
 - [Action Plan Demo](https://drive.google.com/file/d/14wF28FchBIZ2Zv0MxqtR8SeMTxDVN9xO/view?usp=drivesdk)
 - [Prior Versions](https://github.com/bsc7080gbc/genai_prompt_myshelf/tree/main/archive)
 
-## Feedback
+### Feedback
 
 Your feedback is invaluable to me. Please submit any feedback, issues, or feature requests through the GitHub issues page or contact us directly.
 
