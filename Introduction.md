@@ -9,7 +9,7 @@ Ziggy is open for further experimentation. It is designed to be adaptable, allow
 
 While it's acknowledged that some aspects may have been overlooked, the groundwork laid by Ziggy provides a robust base from which users can expand and direct their projects effectively, demonstrating a streamlined and innovative use of technology in data management and automation. If you do get stuck, I will be honest, I was able to use the o1 models with improved logic handling to get most of my questions answered and provisioned desired guidance.
 
-## **CORE FEATURES**:
+**CORE FEATURES**:
 
 1. **Dynamic Data Handling**: Ziggy supports robust handling of JSON files, allowing users to modify, publish, and archive data effortlessly.  
 2. **GitHub Workflows**: The system uses advanced GitHub Actions workflows (`archivedata`, `purgedata`, etc.) for seamless automation and error handling.  
