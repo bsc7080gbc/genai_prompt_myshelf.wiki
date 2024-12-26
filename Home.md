@@ -7,7 +7,8 @@
 The system focuses on automating routine tasks such as data synchronization, archival, and cleanup. Additionally, Ziggy efficiently manages dynamic data files like data.json, supporting versioning and remote updates. Users can also create flexible workflows to handle custom operations, such as purging outdated files and archiving critical data.
 
 
-Initially, all functionalities were consolidated in a single file, but this setup encountered memory limitations with ChatGPT, leading to occasional data loss. To address this, the system evolved to use a private custom GPT. This adaptation allowed key files that control overall behavior to be attached as immutable knowledge, ensuring they are not lost. Meanwhile, the data file, being smaller and more dynamic, became easier to manage.  
+Initially, all functionalities were consolidated in a single file, but this setup encountered memory limitations with ChatGPT, leading to occasional data loss. To address this, the system evolved to use a private custom GPT. This adaptation allowed key files that control overall behavior to be attached as immutable knowledge, ensuring they are not lost. Meanwhile, the data file, being smaller and more dynamic, became easier to manage. 
+ 
 The integration of a GitHub repository has been pivotal, acting as a long-term memory aid and providing a means to recover forgotten data.json information. This setup intentionally avoids the use of databases or middleware to keep the system as straightforward as possible.
 
 
